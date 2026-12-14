@@ -3,8 +3,9 @@
 
 The line is deliberately concrete in its first half (notes open,
 coffee poured, a specific minute) so it feels lived-in rather than
-invented, then turns in the final clause. No alarm clock, no traffic,
-no follow-up explanation.
+invented, then turns on a physical image: locked in the bathroom
+holding the doorknob while the phone buzzes on the desk. That also
+explains the silence. No alarm clock, no traffic, no follow-up.
 """
 
 import os
@@ -12,8 +13,8 @@ from pathlib import Path
 
 EXCUSE = (
     "I had my notes open and coffee poured at 8:57, then spent the "
-    "call trapped in my own bathroom because the doorknob chose "
-    "today to retire."
+    "call locked in my bathroom holding the doorknob while my "
+    "phone buzzed on my desk."
 )
 
 

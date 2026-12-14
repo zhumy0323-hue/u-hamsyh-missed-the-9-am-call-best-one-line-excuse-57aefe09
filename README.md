@@ -4,15 +4,15 @@
 [![rank](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/zhumy0323-hue/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/rank.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
 [![reward](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/zhumy0323-hue/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/reward.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
 
-> I had my notes open and coffee poured at 8:57, then spent the call trapped in my own bathroom because the doorknob chose today to retire.
+> I had my notes open and coffee poured at 8:57, then spent the call locked in my bathroom holding the doorknob while my phone buzzed on my desk.
 
 ## What
 
-A single-line excuse for missing a 9 AM call, written to `entry.txt` by `main.py`. One line, 137 characters, no explanation attached.
+A single-line excuse for missing a 9 AM call, written to `entry.txt` by `main.py`. One line, 143 characters, no explanation attached.
 
 ## Why
 
-The brief asks for an excuse believable enough to sting and funny enough to be forgiven, while dodging the usual alarm-clock and traffic lines. So the first half is a concrete morning detail a real person has lived — notes open, coffee poured, 8:57, ready — which makes the absence sting: this was not someone who forgot. The twist lands in the last clause, where an ordinary doorknob quietly retires and turns readiness into a locked-bathroom story. Tight, specific, and over before anyone can cross-examine it.
+The brief asks for an excuse believable enough to sting and funny enough to be forgiven, while dodging the usual alarm-clock and traffic lines. So the first half is a concrete morning detail a real person has lived — notes open, coffee poured, 8:57, ready — which makes the absence sting: this was not someone who forgot. The twist lands as a physical image — locked in the bathroom holding the doorknob — while the phone buzzing on the desk explains why there was not even a message. Tight, specific, and over before anyone can cross-examine it.
 
 ## How
 
